@@ -1,0 +1,129 @@
+h1{
+    text-align: center;
+    font-size: 40px;
+}
+
+.table-container {
+  width: 100vw;
+  margin: 25px 0;
+}
+
+.table-container .search-row{
+    display: inline-block;
+}
+
+.table-container .btn-add{
+    float: right;
+    margin-right: 2.5vw;
+    margin-top: 5.5px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    background-color: #27855b;
+    color: white;
+    text-decoration: none;
+}
+
+.table-container .btn-add:hover{
+    transition: all 0.5s ease;
+    background-color: #185238;
+    border-radius: 0%;
+}
+
+.search-field {
+    margin: 10px 0;
+    width: 250px;
+    padding: 9px 10px;
+    margin-left: 2.5vw;
+    border: 2px solid #40916d;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.search-field:focus {
+    outline: none;
+    border-color: #185238;
+    box-shadow: 0 0 5px rgba(24, 82, 56, 0.726);
+}
+
+.search-by-gender{
+    margin: 10px 0;
+    width: 100px;
+    padding: 9px 5px;
+    margin-left: 00.5rem;
+    border: 2px solid #40916d;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* ========================= */
+/* Dashboard Responsive CSS */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .table-container {
+    width: 100%;
+    margin: 15px 0;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  /* 🔹 Search row */
+  .table-container .search-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .search-field {
+    width: 70%;
+    margin: 0;
+    font-size: 15px;
+  }
+
+  .search-by-gender {
+    width: 30%;
+    margin: 0;
+    font-size: 15px;
+  }
+
+  /* 🔹 Button on right */
+  .table-container .btn-add {
+    float: right;
+    margin: 10px 0px;
+    width: auto;
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .search-field,
+  .search-by-gender {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .table-container .btn-add {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+}
+
+
+
